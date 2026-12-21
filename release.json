@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.0.0/PernaPDF-1.0.0-Setup.exe",
+  "sha256": "f2449eedc27081f140a834bc9dda7701c30b7401eaad9e9537e78bbee35f1d05",
+  "bytes": 57924432,
+  "notes": [
+    "Prévia pública para Windows 10 e 11 x64, com instaladores EXE e MSI.",
+    "Documentos em abas, OCR local em português e inglês e recuperação de rascunhos.",
+    "Edição de conteúdo, organização, compressão, conversão, comparação e proteção AES-256.",
+    "Tarja de sigilo por cópia rasterizada, com descarte das estruturas originais.",
+    "Assinatura A1 e coassinatura quando permitida; teste real do certificado ICP-Brasil no VALIDAR ITI pendente."
+  ],
+  "status": "preview"
+}
