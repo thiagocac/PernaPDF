@@ -1,14 +1,15 @@
 {
-  "version": "1.0.0",
-  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.0.0/PernaPDF-1.0.0-Setup.exe",
-  "sha256": "f2449eedc27081f140a834bc9dda7701c30b7401eaad9e9537e78bbee35f1d05",
-  "bytes": 57924432,
+  "version": "1.0.1",
+  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.0.1/PernaPDF-1.0.1-Setup.exe",
+  "sha256": "2ebe65babeee71130117ab6ff79760af28820008949404295c431826d0369109",
+  "bytes": 56205136,
   "notes": [
-    "Prévia pública para Windows 10 e 11 x64, com instaladores EXE e MSI.",
-    "Documentos em abas, OCR local em português e inglês e recuperação de rascunhos.",
-    "Edição de conteúdo, organização, compressão, conversão, comparação e proteção AES-256.",
-    "Tarja de sigilo por cópia rasterizada, com descarte das estruturas originais.",
-    "Assinatura A1 e coassinatura quando permitida; teste real do certificado ICP-Brasil no VALIDAR ITI pendente."
+    "Atualização de segurança e interface recomendada para quem usa a versão 1.0.0.",
+    "Bibliotecas e runtime atualizados, proteção reforçada no tratamento de PDFs e nas consultas de certificados.",
+    "Busca por documento, navegação entre resultados com F3 e Shift+F3, lista de abas e diálogos adaptáveis.",
+    "Verificação local de integridade, recuperação criptografada e consulta HTTPS de atualizações revisadas.",
+    "Nova logo oficial no aplicativo, nos instaladores e no site.",
+    "Prévia pública para Windows 10/11 x64. A confirmação com certificado A1 ICP-Brasil real no VALIDAR do ITI está pendente."
   ],
   "status": "preview"
 }
