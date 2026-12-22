@@ -1,12 +1,12 @@
 {
-  "version": "1.1.10",
-  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.1.10/PernaPDF-1.1.10-Setup.exe",
-  "sha256": "c846a2e0c9677c2110c7e440bda76fdcab4977c18fa3e1fed2e734a12370a75c",
-  "bytes": 59260762,
+  "version": "1.1.11",
+  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.1.11/PernaPDF-1.1.11-Setup.exe",
+  "sha256": "af481878c0d995b76640b024d99007ab1b4966be291e535bfd0a2897d1b63d64",
+  "bytes": 59273050,
   "notes": [
-    "Adicione sua assinatura A1 a PDFs compatíveis que outra pessoa já assinou. A nova cópia preserva as revisões anteriores.",
-    "Correção de assinatura em documentos com índices híbridos. O original fica preservado.",
-    "Cadastre o A1 pelo menu Assinaturas. Em perfis compartilhados, prefira Usar só desta vez.",
+    "Em Páginas → Margens, ajuste os quatro lados em milímetros e compare a prévia com o original.",
+    "Mantenha o formato da folha, amplie o papel ou recorte bordas. A opção Encadernar reserva 25 mm à esquerda e 10 mm nos demais lados.",
+    "Aplique à página atual, a todas ou a um intervalo. Use Ctrl+Z para desfazer ou Salvar cópia para guardar o resultado.",
     "Prévia para Windows x64. A validação oficial com A1 real no ITI ainda está pendente."
   ],
   "status": "preview"
