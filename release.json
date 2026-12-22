@@ -1,16 +1,14 @@
 {
-  "version": "1.2.0",
-  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.2.0/PernaPDF-1.2.0-Setup.exe",
-  "sha256": "9c4048c54eaabeac653e9de772e1d996f98fddef0a7cef9905ea87b9dddf1c0f",
-  "bytes": 59207504,
+  "version": "1.2.1",
+  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.2.1/PernaPDF-1.2.1-Setup.exe",
+  "sha256": "ef2520b839882984b4eb4f6145fe644df402c28da51103fda144839188e97d7f",
+  "bytes": 59211600,
   "notes": [
-    "Comparação inteligente: relacione páginas pelo conteúdo, revise diferenças com F7, amplie a região correspondente e gere um relatório em PDF.",
-    "Organizador visual: selecione, arraste, gire, duplique, exclua, copie e extraia páginas de documentos editáveis.",
-    "Busque texto em todos os PDFs abertos com Ctrl+Shift+F e navegue até o trecho encontrado.",
-    "Carimbos de revisão com modelos reutilizáveis, nome, data e hora. Acesse arquivos recém-salvos com Último resultado.",
-    "Unir, dividir e converter: prévias, ordenação de arquivos, rotação de fotos e divisão por página ou grupos personalizados.",
-    "Painel Ações rápidas, controles adaptados a janelas estreitas, correções de rolagem e edição e carregamento de ferramentas opcionais sob demanda.",
-    "Prévia para Windows x64. A validação oficial com A1 real no ITI ainda está pendente."
+    "Ao abrir um PDF em outra aba, a primeira página ganha prioridade sobre as miniaturas na fila.",
+    "O leitor reduz as cópias de imagens ao abrir PDFs digitalizados e prepara a próxima página durante a leitura.",
+    "Ao expandir a barra de ferramentas no fim da página, o leitor mantém sua posição.",
+    "O desempenho varia conforme o arquivo e o computador. Nos testes, a primeira aba levou mais tempo para abrir.",
+    "Prévia para Windows x64. A conferência com certificado A1 real no VALIDAR do ITI continua pendente."
   ],
   "status": "preview"
 }
