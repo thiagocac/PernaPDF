@@ -50,7 +50,7 @@ if (check && statusLine && window.crypto?.subtle) {
       if (digest !== published) return report("mismatch", other);
       report("match", "O SHA-256 confere com o instalador " + type.toUpperCase() + " publicado acima.");
     } catch {
-      report("error", "Não foi possível conferir o arquivo. Use o comando do PowerShell abaixo.");
+      report("error", "Não foi possível conferir o arquivo. Tente novamente.");
     }
   });
 }
