@@ -1,13 +1,13 @@
 {
-  "version": "1.1.7",
-  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.1.7/PernaPDF-1.1.7-Setup.exe",
-  "sha256": "77165490d9935a107bb488986784719695bdaf7193d4371e80504e5336c7134b",
-  "bytes": 59232080,
+  "version": "1.1.10",
+  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.1.10/PernaPDF-1.1.10-Setup.exe",
+  "sha256": "c846a2e0c9677c2110c7e440bda76fdcab4977c18fa3e1fed2e734a12370a75c",
+  "bytes": 59260762,
   "notes": [
-    "Em Assinaturas > Assinar A1, clique para posicionar o carimbo ou arraste para definir a área. Confira a prévia antes de autorizar.",
-    "O programa avisa quando o certificado está perto de vencer e permite corrigir a senha sem selecionar o arquivo novamente.",
-    "Se a gravação falhar, escolha outro destino para salvar a mesma cópia assinada.",
-    "Prévia pública para Windows 10 e 11 x64. A validação com certificado A1 ICP-Brasil real no VALIDAR do ITI continua pendente."
+    "Adicione sua assinatura A1 a PDFs compatíveis que outra pessoa já assinou. A nova cópia preserva as revisões anteriores.",
+    "Correção de assinatura em documentos com índices híbridos. O original fica preservado.",
+    "Cadastre o A1 pelo menu Assinaturas. Em perfis compartilhados, prefira Usar só desta vez.",
+    "Prévia para Windows x64. A validação oficial com A1 real no ITI ainda está pendente."
   ],
   "status": "preview"
 }
