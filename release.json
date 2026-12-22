@@ -1,14 +1,13 @@
 {
-  "version": "1.0.1",
-  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.0.1/PernaPDF-1.0.1-Setup.exe",
-  "sha256": "2ebe65babeee71130117ab6ff79760af28820008949404295c431826d0369109",
-  "bytes": 56205136,
+  "version": "1.1.0",
+  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.1.0/PernaPDF-1.1.0-Setup.exe",
+  "sha256": "f16be6096162870b8c30c5d49114cd3e1739d85b44e885f23cafb07ff544ee45",
+  "bytes": 56217424,
   "notes": [
-    "Atualização de segurança e interface recomendada para quem usa a versão 1.0.0.",
-    "Bibliotecas e runtime atualizados, proteção reforçada no tratamento de PDFs e nas consultas de certificados.",
-    "Busca por documento, navegação entre resultados com F3 e Shift+F3, lista de abas e diálogos adaptáveis.",
-    "Verificação local de integridade, recuperação criptografada e consulta HTTPS de atualizações revisadas.",
-    "Nova logo oficial no aplicativo, nos instaladores e no site.",
+    "Os PDFs abertos com o PernaPDF pelo Windows aparecem em abas da mesma janela.",
+    "Páginas e miniaturas carregam em segundo plano. A navegação rápida prioriza o último pedido.",
+    "Imagem em PDF, Unir PDFs e Dividir PDF estão na faixa Ferramentas.",
+    "Divida por número de arquivos, páginas por arquivo ou intervalos. Una também abas com alterações pendentes.",
     "Prévia pública para Windows 10/11 x64. A confirmação com certificado A1 ICP-Brasil real no VALIDAR do ITI está pendente."
   ],
   "status": "preview"
