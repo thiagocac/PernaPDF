@@ -1,7 +1,6 @@
 "use strict";
 
-// Only clipboard interaction; downloads and release information also work
-// with JavaScript disabled. No network requests, analytics or local storage.
+// Clipboard and local integrity check only. No analytics, uploads or storage.
 const copyStatus = document.getElementById("copy-status");
 
 document.querySelectorAll("[data-copy]").forEach((button) => {
@@ -22,3 +21,36 @@ document.querySelectorAll("[data-copy]").forEach((button) => {
     }
   });
 });
+
+const check = document.getElementById("check-installer");
+const statusLine = document.getElementById("check-result");
+if (check && statusLine && window.crypto?.subtle) {
+  document.getElementById("local-check").hidden = false;
+  let generation = 0;
+  check.addEventListener("change", async () => {
+    const current = ++generation;
+    function report(state, message) {
+      if (current !== generation) return;
+      statusLine.dataset.state = state;
+      statusLine.textContent = message;
+    }
+    const file = check.files[0];
+    if (!file) return report("idle", "");
+    const type = /\.(exe|msi)$/i.exec(file.name)?.[1].toLowerCase();
+    if (!type) return report("invalid", "Escolha apenas um instalador EXE ou MSI.");
+    const other = "Arquivo diferente da versão publicada. Não execute esta cópia. Baixe o instalador nesta página.";
+    if (file.size === 0 || file.size > 100 * 1024 * 1024) return report("mismatch", other);
+    report("pending", "Conferindo o arquivo neste dispositivo…");
+    try {
+      const data = await file.arrayBuffer();
+      if (current !== generation) return;
+      const bytes = new Uint8Array(await crypto.subtle.digest("SHA-256", data));
+      const digest = Array.from(bytes, b => b.toString(16).padStart(2, "0")).join("");
+      const published = document.getElementById(type + "-hash").textContent.trim();
+      if (digest !== published) return report("mismatch", other);
+      report("match", "O SHA-256 confere com o instalador " + type.toUpperCase() + " publicado acima.");
+    } catch {
+      report("error", "Não foi possível conferir o arquivo. Use o comando do PowerShell abaixo.");
+    }
+  });
+}

@@ -181,7 +181,12 @@
             <span class="download-icon" aria-hidden="true"></span>
           </a>
           <div class="checksums" id="integridade">
-            <h3>Verificação dos arquivos (SHA-256)</h3>
+            <h3>Conferir o instalador 1.1.4</h3>
+            <div class="local-check" id="local-check" hidden>
+              <p id="check-hint">Escolha o EXE ou MSI baixado. O navegador compara o SHA-256 aqui, sem enviar o arquivo.</p>
+              <input id="check-installer" type="file" accept=".exe,.msi" aria-label="Escolher instalador para conferir" aria-describedby="check-hint">
+              <p id="check-result" role="status" aria-live="polite" aria-atomic="true"></p>
+            </div>
             <div class="hash-item">
               <div class="hash-label"><span>Instalador EXE</span><button type="button" data-copy="exe-hash">Copiar <span class="sr-only">SHA-256 do EXE</span></button></div>
               <code id="exe-hash">189139e1f19abab79587aa00e2f5ac50d785f692e617bab7903ef37e749fa4e2</code>
@@ -210,7 +215,7 @@
           <h2 id="instalacao-titulo">Como instalar.</h2>
         </div>
         <ol class="step-grid">
-          <li><span class="step-number">1</span><div><h3>Baixe o instalador</h3><p>Escolha EXE ou MSI e confira a integridade do arquivo.</p></div></li>
+          <li><span class="step-number">1</span><div><h3>Baixe o instalador</h3><p>Escolha EXE ou MSI e <a href="#integridade">confira o arquivo</a>. Para compartilhar, envie o link desta página.</p></div></li>
           <li><span class="step-number">2</span><div><h3>Instale no Windows</h3><p>Siga a instalação por usuário. O runtime já vem incluído.</p></div></li>
           <li><span class="step-number">3</span><div><h3>Abra o PernaPDF</h3><p>No menu Iniciar, escolha o aplicativo e abra um PDF. Salve uma cópia ao editar.</p></div></li>
         </ol>

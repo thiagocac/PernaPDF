@@ -283,3 +283,12 @@ footer { padding: 27px 0; background: white; border-top: 1px solid var(--border)
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+.local-check { margin: 0 0 18px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+.local-check p { margin: 0; font-size: .85rem; line-height: 1.5; color: var(--text); }
+.local-check input { width: 100%; min-width: 0; display: block; margin-top: 10px; color: var(--text); font: inherit; font-size: .82rem; }
+.local-check input::file-selector-button { background: var(--teal-deep); border: 0; border-radius: 6px; padding: 10px 12px; margin-right: 9px; color: white; font-weight: 650; cursor: pointer; }
+.local-check input:focus-visible { outline: 3px solid #087e85; outline-offset: 3px; }
+#check-result:not(:empty) { margin-top: 12px; padding: 10px; border-radius: 6px; background: #eff6f6; font-weight: 600; }
+#check-result[data-state="match"] { color: #075951; background: #def5ed; }
+#check-result:is([data-state="invalid"], [data-state="mismatch"], [data-state="error"]) { color: #822425; background: #fff1ef; }
