@@ -1,13 +1,13 @@
 {
-  "version": "1.1.5",
-  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.1.5/PernaPDF-1.1.5-Setup.exe",
-  "sha256": "30ace3de0c382319c6bea042973b88f102beccf5e85ef62bee026027fa721850",
-  "bytes": 59215696,
+  "version": "1.1.6",
+  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.1.6/PernaPDF-1.1.6-Setup.exe",
+  "sha256": "d1a6401e0f4caae44909378e3736cd9b805f1e6be092e3f41796f51fc5ddf709",
+  "bytes": 59232080,
   "notes": [
-    "O leitor aguarda a inicialização do auxiliar antes de enviar o PDF. Esc permite cancelar a espera.",
-    "Ajuda > Diagnóstico do leitor mostra inicializações e interrupções recentes sem dados dos documentos.",
-    "Confira o instalador EXE ou MSI na página oficial. A comparação é feita no navegador.",
-    "Prévia pública para Windows 10/11 x64. A confirmação com certificado A1 ICP-Brasil real no VALIDAR do ITI está pendente."
+    "Em Editar > Inserir texto, clique na página para digitar. Arraste antes de escrever para definir a largura.",
+    "Use a alça Mover para reposicionar o bloco. Escolha o tamanho, o negrito e a cor na barra ao lado do texto.",
+    "Ctrl+Enter aplica e Esc cancela. Os blocos criados a partir da 1.1.6 podem ser editados ao reabrir a cópia salva.",
+    "Prévia pública para Windows 10 e 11 x64. A validação com certificado A1 ICP-Brasil real no VALIDAR do ITI continua pendente."
   ],
   "status": "preview"
 }
