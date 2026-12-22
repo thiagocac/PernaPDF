@@ -1,12 +1,12 @@
 {
-  "version": "1.1.3",
-  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.1.3/PernaPDF-1.1.3-Setup.exe",
-  "sha256": "60670d2229c19fa5a0dc9fbd605b5b46cca322a2c3475de2e1fa907e78717dcd",
-  "bytes": 59219792,
+  "version": "1.1.4",
+  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.1.4/PernaPDF-1.1.4-Setup.exe",
+  "sha256": "189139e1f19abab79587aa00e2f5ac50d785f692e617bab7903ef37e749fa4e2",
+  "bytes": 59227984,
   "notes": [
-    "Menos espera entre páginas em documentos longos e rolagem mais precisa no touchpad.",
-    "O leitor prepara a página seguinte no sentido da leitura quando você começa a navegar.",
-    "Shift com a roda desloca a página na horizontal. Ctrl+Home e Ctrl+End levam à primeira e à última página.",
+    "Clique em Recolher ou pressione Ctrl+F1 para ganhar espaço de leitura. Expandir restaura a barra completa.",
+    "As abas e os atalhos para abrir, salvar, mostrar miniaturas e buscar continuam disponíveis.",
+    "O PernaPDF lembra a preferência. Ctrl+F abre a busca sem expandir as ferramentas.",
     "Prévia pública para Windows 10/11 x64. A confirmação com certificado A1 ICP-Brasil real no VALIDAR do ITI está pendente."
   ],
   "status": "preview"
