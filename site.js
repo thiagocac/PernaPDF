@@ -114,3 +114,31 @@ if (catalog && search && clearSearch && count && empty && reset && filterButtons
   catalog.hidden = false;
   updateCatalog();
 }
+
+
+// Move the screenshot gently with the pointer on mouse-equipped devices.
+const product = document.querySelector(".product");
+const tiltPreference = window.matchMedia("(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)");
+if (product) {
+  const resetTilt = () => {
+    product.classList.remove("is-tilting");
+    for (const property of ["--product-tilt-x", "--product-tilt-y", "--product-shift-x", "--product-shift-y"]) {
+      product.style.removeProperty(property);
+    }
+  };
+  product.addEventListener("pointermove", (event) => {
+    if (!tiltPreference.matches || event.pointerType !== "mouse") return;
+    const bounds = product.getBoundingClientRect();
+    if (!bounds.width || !bounds.height) return;
+    const horizontal = Math.max(-1, Math.min(1, (event.clientX - bounds.left) / bounds.width * 2 - 1));
+    const vertical = Math.max(-1, Math.min(1, (event.clientY - bounds.top) / bounds.height * 2 - 1));
+    product.classList.add("is-tilting");
+    product.style.setProperty("--product-tilt-x", (-vertical * 5).toFixed(2) + "deg");
+    product.style.setProperty("--product-tilt-y", (horizontal * 6).toFixed(2) + "deg");
+    product.style.setProperty("--product-shift-x", (horizontal * 6).toFixed(2) + "px");
+    product.style.setProperty("--product-shift-y", (vertical * 4).toFixed(2) + "px");
+  });
+  product.addEventListener("pointerleave", resetTilt);
+  product.addEventListener("pointercancel", resetTilt);
+  tiltPreference.addEventListener("change", resetTilt);
+}
