@@ -1,6 +1,6 @@
 "use strict";
 
-// Clipboard and local integrity check only. No analytics, uploads or storage.
+// Clipboard, local integrity check and catalog filtering. No analytics, uploads or storage.
 const copyStatus = document.getElementById("copy-status");
 
 document.querySelectorAll("[data-copy]").forEach((button) => {
@@ -50,7 +50,67 @@ if (check && statusLine && window.crypto?.subtle) {
       if (digest !== published) return report("mismatch", other);
       report("match", "O SHA-256 confere com o instalador " + type.toUpperCase() + " publicado acima.");
     } catch {
-      report("error", "Não foi possível conferir o arquivo. Use o comando do PowerShell abaixo.");
+      report("error", "Não foi possível conferir o arquivo. Tente novamente.");
     }
   });
+}
+
+ 
+// Catalog filters enhance the static, fully readable feature list.
+const catalog = document.getElementById("catalog-controls");
+const search = document.getElementById("feature-search");
+const clearSearch = document.getElementById("clear-search");
+const filterButtons = [...document.querySelectorAll("[data-filter]")];
+const featureCards = [...document.querySelectorAll("#feature-grid .feature")];
+const count = document.getElementById("catalog-count");
+const empty = document.getElementById("catalog-empty");
+const reset = document.getElementById("reset-catalog");
+
+if (catalog && search && clearSearch && count && empty && reset && filterButtons.length && featureCards.length) {
+  const normalize = (text) => text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const searchableCards = featureCards.map((card) => ({
+    element: card,
+    category: card.dataset.category,
+    text: normalize(card.textContent + " " + card.dataset.category)
+  }));
+  let category = "all";
+  function updateCatalog() {
+    const terms = normalize(search.value).trim().split(/\s+/).filter(Boolean);
+    let visible = 0;
+    for (const card of searchableCards) {
+      const matchesCategory = category === "all" || category === card.category;
+      const matchesSearch = terms.every((term) => card.text.includes(term));
+      card.element.hidden = !(matchesCategory && matchesSearch);
+      if (!card.element.hidden) visible++;
+    }
+    for (const button of filterButtons) {
+      button.setAttribute("aria-pressed", String(button.dataset.filter === category));
+    }
+    clearSearch.hidden = search.value.length === 0;
+    empty.hidden = visible !== 0;
+    count.textContent = visible === 1
+      ? "1 funcionalidade encontrada"
+      : visible + " funcionalidades encontradas";
+  }
+
+  search.addEventListener("input", updateCatalog);
+  for (const button of filterButtons) {
+    button.addEventListener("click", () => {
+      category = button.dataset.filter;
+      updateCatalog();
+    });
+  }
+  clearSearch.addEventListener("click", () => {
+    search.value = "";
+    updateCatalog();
+    search.focus();
+  });
+  reset.addEventListener("click", () => {
+    category = "all";
+    search.value = "";
+    updateCatalog();
+    search.focus();
+  });
+  catalog.hidden = false;
+  updateCatalog();
 }
