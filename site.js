@@ -140,5 +140,10 @@ if (product) {
   });
   product.addEventListener("pointerleave", resetTilt);
   product.addEventListener("pointercancel", resetTilt);
+  window.addEventListener("pointermove", (event) => {
+    if (product.classList.contains("is-tilting") && !product.contains(event.target)) resetTilt();
+  }, { passive: true });
+  window.addEventListener("scroll", resetTilt, { passive: true });
+  window.addEventListener("blur", resetTilt);
   tiltPreference.addEventListener("change", resetTilt);
 }
