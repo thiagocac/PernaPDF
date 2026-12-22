@@ -1,12 +1,12 @@
 {
-  "version": "1.1.4",
-  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.1.4/PernaPDF-1.1.4-Setup.exe",
-  "sha256": "189139e1f19abab79587aa00e2f5ac50d785f692e617bab7903ef37e749fa4e2",
-  "bytes": 59227984,
+  "version": "1.1.5",
+  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.1.5/PernaPDF-1.1.5-Setup.exe",
+  "sha256": "30ace3de0c382319c6bea042973b88f102beccf5e85ef62bee026027fa721850",
+  "bytes": 59215696,
   "notes": [
-    "Clique em Recolher ou pressione Ctrl+F1 para ganhar espaço de leitura. Expandir restaura a barra completa.",
-    "As abas e os atalhos para abrir, salvar, mostrar miniaturas e buscar continuam disponíveis.",
-    "O PernaPDF lembra a preferência. Ctrl+F abre a busca sem expandir as ferramentas.",
+    "O leitor aguarda a inicialização do auxiliar antes de enviar o PDF. Esc permite cancelar a espera.",
+    "Ajuda > Diagnóstico do leitor mostra inicializações e interrupções recentes sem dados dos documentos.",
+    "Confira o instalador EXE ou MSI na página oficial. A comparação é feita no navegador.",
     "Prévia pública para Windows 10/11 x64. A confirmação com certificado A1 ICP-Brasil real no VALIDAR do ITI está pendente."
   ],
   "status": "preview"
