@@ -373,3 +373,6 @@ section[id], #duvidas, #integridade { scroll-margin-top: 24px; }
     transition: transform 100ms ease-out;
   }
 }
+
+/* Clarify which features belong to the upcoming release. */
+.feature .feature-release { margin: 0 0 8px; padding: 0; color: var(--teal-deep); font-size: .78rem; font-weight: 650; }

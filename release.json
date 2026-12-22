@@ -1,12 +1,15 @@
 {
-  "version": "1.1.11",
-  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.1.11/PernaPDF-1.1.11-Setup.exe",
-  "sha256": "af481878c0d995b76640b024d99007ab1b4966be291e535bfd0a2897d1b63d64",
-  "bytes": 59273050,
+  "version": "1.2.0",
+  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.2.0/PernaPDF-1.2.0-Setup.exe",
+  "sha256": "9c4048c54eaabeac653e9de772e1d996f98fddef0a7cef9905ea87b9dddf1c0f",
+  "bytes": 59207504,
   "notes": [
-    "Em Páginas → Margens, ajuste os quatro lados em milímetros e compare a prévia com o original.",
-    "Mantenha o formato da folha, amplie o papel ou recorte bordas. A opção Encadernar reserva 25 mm à esquerda e 10 mm nos demais lados.",
-    "Aplique à página atual, a todas ou a um intervalo. Use Ctrl+Z para desfazer ou Salvar cópia para guardar o resultado.",
+    "Comparação inteligente: relacione páginas pelo conteúdo, revise diferenças com F7, amplie a região correspondente e gere um relatório em PDF.",
+    "Organizador visual: selecione, arraste, gire, duplique, exclua, copie e extraia páginas de documentos editáveis.",
+    "Busque texto em todos os PDFs abertos com Ctrl+Shift+F e navegue até o trecho encontrado.",
+    "Carimbos de revisão com modelos reutilizáveis, nome, data e hora. Acesse arquivos recém-salvos com Último resultado.",
+    "Unir, dividir e converter: prévias, ordenação de arquivos, rotação de fotos e divisão por página ou grupos personalizados.",
+    "Painel Ações rápidas, controles adaptados a janelas estreitas, correções de rolagem e edição e carregamento de ferramentas opcionais sob demanda.",
     "Prévia para Windows x64. A validação oficial com A1 real no ITI ainda está pendente."
   ],
   "status": "preview"
