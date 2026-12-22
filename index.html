@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="PernaPDF, aplicativo gratuito para Windows x64. Leitura, edição, OCR local, organização e assinatura digital de documentos PDF.">
+  <meta name="description" content="PernaPDF, aplicativo gratuito para Windows x64. Leitura, edição, OCR local, organização e assinatura digital. Conheça também a próxima versão 1.2.0.">
   <meta name="theme-color" content="#123e43">
   <meta property="og:image" content="https://thiagocac.github.io/PernaPDF/assets/pernapdf.png">
   <meta property="og:image:width" content="192">
@@ -15,8 +15,8 @@
   <link rel="icon" href="assets/favicon.ico" sizes="32x32">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=20261222-3">
-  <script src="site.js?v=20261222-3" defer></script>
+  <link rel="stylesheet" href="style.css?v=preview-120">
+  <script src="site.js?v=preview-120" defer></script>
 </head>
 <body>
   <a class="skip" href="#principal">Pular para o conteúdo</a>
@@ -39,24 +39,24 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <div class="release-label"><span class="status-dot"></span> Versão 1.1.11 <span class="dot-separator">·</span> Prévia pública</div>
+          <div class="release-label"><span class="status-dot"></span> Prévia da versão 1.2.0 <span class="dot-separator">·</span> Em preparação</div>
           <h1>Tudo o que você precisa para <em>trabalhar com PDFs.</em></h1>
           <p class="hero-intro">Leia, edite, organize, converta e assine seus documentos com um aplicativo gratuito para Windows. Seus PDFs são processados no próprio computador.</p>
           <div class="hero-actions">
             <a class="button primary" href="https://github.com/thiagocac/PernaPDF/releases/download/v1.1.11/PernaPDF-1.1.11-Setup.exe">
               <span class="download-icon" aria-hidden="true"></span>
-              <span><strong>Baixar para Windows</strong><small>Instalador EXE · 56,5 MiB</small></span>
+              <span><strong>Baixar a versão 1.1.11</strong><small>Windows x64 · instalador EXE · 56,5 MiB</small></span>
             </a>
             <a class="text-link" href="#recursos">Explorar funcionalidades <span aria-hidden="true">↓</span></a>
           </div>
           <p class="requirements"><span class="check-mark" aria-hidden="true"></span> Windows 10/11 x64 <span class="dot-separator">·</span> Sem mensalidade</p>
-          <p class="update-recommendation">Já usa o PernaPDF? Atualize para a versão 1.1.11. <a href="#novidades">Confira as melhorias.</a></p>
+          <p class="update-recommendation">A versão 1.2.0 está em testes. A versão pública para download é a 1.1.11. <a href="#novidades">Conheça as novidades previstas.</a></p>
         </div>
         <figure class="product">
           <div class="product-frame">
-            <img src="assets/interface.webp" width="1280" height="800" alt="Interface do PernaPDF exibindo um documento PDF fictício, com abas, ferramentas de conversão, união e divisão e miniaturas das páginas." fetchpriority="high">
+            <img src="assets/interface-1.2.0.webp" width="1280" height="800" alt="Interface da versão 1.2.0 do PernaPDF com um documento de demonstração, busca nas abas, miniaturas, ferramentas e acesso ao último resultado." fetchpriority="high">
           </div>
-          <figcaption>Interface real do PernaPDF · abas, ferramentas e miniaturas.</figcaption>
+          <figcaption>Prévia da interface 1.2.0 · busca nas abas e último resultado salvo.</figcaption>
         </figure>
       </div>
     </section>
@@ -64,13 +64,16 @@
     <section class="release-update" id="novidades" aria-labelledby="novidades-titulo">
       <div class="wrap release-update-grid">
         <div>
-          <h2 id="novidades-titulo">Novidades da versão 1.1.11</h2>
-          <p>Em <strong>Páginas → Margens</strong>, prepare o PDF para imprimir ou encadernar. Confira o resultado na prévia antes de salvar.</p>
+          <span class="eyebrow">Próximo lançamento</span>
+          <h2 id="novidades-titulo">PernaPDF 1.2.0: produtividade no dia a dia.</h2>
+          <p>Recursos em desenvolvimento e validação para revisar laudos, comparar propostas, organizar contratos e preparar documentos. A disponibilidade final será confirmada no lançamento.</p>
         </div>
         <ul>
-          <li>Para manter a folha A4, reduza o conteúdo proporcionalmente. Para manter o tamanho do texto, amplie a folha.</li>
-          <li>Ajuste cada lado em milímetros ou escolha <strong>Encadernar</strong> para reservar 25 mm à esquerda e 10 mm nos outros lados.</li>
-          <li>Aplique à página atual, a todas ou a um intervalo, como <strong>1-3, 5</strong>. Compare com o original e use <strong>Salvar cópia</strong>.</li>
+          <li><strong>Comparação inteligente:</strong> identifica alterações mesmo quando páginas mudam de posição.</li>
+          <li><strong>Organizador visual:</strong> arraste páginas, selecione grupos, gire, duplique, importe e extraia.</li>
+          <li><strong>Busca em todas as abas:</strong> consulte vários documentos em uma única pesquisa.</li>
+          <li><strong>Carimbos de revisão:</strong> personalize marcações como APROVADO, CONFERIDO e REVISAR.</li>
+          <li><strong>Último resultado:</strong> abra o arquivo salvo, localize sua pasta ou copie o caminho.</li>
         </ul>
       </div>
     </section>
@@ -88,7 +91,7 @@
         <div class="section-heading">
           <span class="eyebrow">Catálogo de ferramentas</span>
           <h2 id="recursos-titulo">Encontre a ferramenta certa.</h2>
-          <p>Conheça os recursos disponíveis no PernaPDF e veja como cada um pode facilitar seu trabalho com documentos.</p>
+          <p>Conheça os recursos do PernaPDF. As ferramentas identificadas como Prévia 1.2.0 estão sendo validadas para o próximo lançamento.</p>
         </div>
         <div class="catalog-controls" id="catalog-controls" hidden>
           <div class="catalog-search">
@@ -156,8 +159,15 @@
           <article class="feature" data-category="leitura">
             <div class="feature-icon"><img src="assets/compare.png" alt="" width="30" height="30" loading="lazy"></div>
             <h3>Comparação de versões</h3>
-            <p>Identifique mudanças entre dois documentos.</p>
-            <ul><li>Compare página a página.</li><li>Confira diferenças no texto e na apresentação visual.</li></ul>
+            <p>Compare documentos página a página usando texto e diferenças visuais.</p>
+            <ul><li>Confira versões lado a lado.</li><li>Use a lista de resultados para navegar até as diferenças.</li></ul>
+          </article>
+          <article class="feature" data-category="leitura">
+            <div class="feature-icon"><img src="assets/compare.png" alt="" width="30" height="30" loading="lazy"></div>
+            <p class="feature-release"><strong>Prévia 1.2.0</strong></p>
+            <h3>Comparação inteligente</h3>
+            <p>Compare propostas, contratos e relatórios mesmo quando folhas são inseridas, removidas ou movimentadas.</p>
+            <ul><li>Relacione páginas semelhantes pelo conteúdo, além de sua posição.</li><li>Identifique páginas iguais, adicionadas, excluídas, movidas ou alteradas.</li><li>Revise diferenças de texto, valores e aparência lado a lado.</li><li>Ajuste manualmente correspondências duvidosas e revise o resultado antes de decidir.</li></ul>
           </article>
           <article class="feature" data-category="proteção">
             <div class="feature-icon"><img src="assets/lock.png" alt="" width="30" height="30" loading="lazy"></div>
@@ -183,6 +193,34 @@
             <h3>Preferências e recuperação</h3>
             <p>Ajuste o aplicativo ao seu fluxo de trabalho.</p>
             <ul><li>Gerencie histórico e favoritos.</li><li>Controle a recuperação local de rascunhos.</li><li>Consulte o manual integrado e verifique atualizações em Ajuda.</li></ul>
+          </article>
+          <article class="feature" data-category="leitura">
+            <div class="feature-icon"><img src="assets/sidebar.png" alt="" width="30" height="30" loading="lazy"></div>
+            <p class="feature-release"><strong>Prévia 1.2.0</strong></p>
+            <h3>Busca em todas as abas</h3>
+            <p>Localize uma obra, cliente, contrato ou termo em todos os PDFs abertos.</p>
+            <ul><li>Use Ctrl+Shift+F ou o menu Exibir → Buscar em todas as abas.</li><li>Confira resultados agrupados por documento, página e trecho.</li><li>Abra a ocorrência diretamente no documento correspondente.</li></ul>
+          </article>
+          <article class="feature" data-category="edicao">
+            <div class="feature-icon"><img src="assets/highlight.png" alt="" width="30" height="30" loading="lazy"></div>
+            <p class="feature-release"><strong>Prévia 1.2.0</strong></p>
+            <h3>Carimbos de revisão</h3>
+            <p>Aplique marcações visuais padronizadas para indicar a situação de documentos.</p>
+            <ul><li>Selecione carimbos como CONFERIDO, APROVADO e REVISAR.</li><li>Personalize o texto, a cor, o nome ou setor, a data e a hora.</li><li>Salve modelos reutilizáveis localmente.</li><li>Os carimbos são anotações visuais. Para assinar digitalmente, use o certificado A1.</li></ul>
+          </article>
+          <article class="feature" data-category="paginas">
+            <div class="feature-icon"><img src="assets/merge.png" alt="" width="30" height="30" loading="lazy"></div>
+            <p class="feature-release"><strong>Prévia 1.2.0</strong></p>
+            <h3>Organizador visual de páginas</h3>
+            <p>Monte um PDF usando miniaturas das páginas e seleção múltipla.</p>
+            <ul><li>Arraste páginas ou grupos para outra posição.</li><li>Selecione por intervalo, gire, duplique ou exclua páginas.</li><li>Importe páginas de outros PDFs e extraia a seleção.</li><li>Confira o arranjo antes de aplicar.</li></ul>
+          </article>
+          <article class="feature" data-category="leitura">
+            <div class="feature-icon"><img src="assets/open.png" alt="" width="30" height="30" loading="lazy"></div>
+            <p class="feature-release"><strong>Prévia 1.2.0</strong></p>
+            <h3>Último resultado salvo</h3>
+            <p>Encontre o arquivo gerado após salvar, unir, dividir ou exportar.</p>
+            <ul><li>Abra o PDF resultante no PernaPDF quando disponível.</li><li>Localize o arquivo ou a pasta no Explorador do Windows.</li><li>Copie o caminho para colar em outro aplicativo.</li></ul>
           </article>
         </div>
         <div class="catalog-empty" id="catalog-empty" hidden>
@@ -225,6 +263,7 @@
         <div class="download-copy">
           <span class="eyebrow">Download oficial</span>
           <h2 id="download-titulo">PernaPDF 1.1.11</h2>
+          <p class="release-availability"><strong>Versão pública disponível.</strong> A versão 1.2.0 será disponibilizada depois da conclusão dos testes.</p>
           <p>Instaladores para Windows de 64 bits, com as bibliotecas necessárias incluídas. Os dois formatos instalam o mesmo aplicativo.</p>
           <dl class="release-details">
             <div><dt>Versão</dt><dd>1.1.11 · prévia pública</dd></div>
