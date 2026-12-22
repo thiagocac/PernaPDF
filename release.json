@@ -1,12 +1,12 @@
 {
-  "version": "1.1.1",
-  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.1.1/PernaPDF-1.1.1-Setup.exe",
-  "sha256": "d2fc6e4209ccfb0025f9b432bd31b03eeef13aabb26dce96f5b94fb5f32ff128",
-  "bytes": 59207504,
+  "version": "1.1.3",
+  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.1.3/PernaPDF-1.1.3-Setup.exe",
+  "sha256": "60670d2229c19fa5a0dc9fbd605b5b46cca322a2c3475de2e1fa907e78717dcd",
+  "bytes": 59219792,
   "notes": [
-    "Abertura mais rápida do primeiro documento e de novas abas.",
-    "O histórico de arquivos recentes é gravado em segundo plano.",
-    "Ajuste da barra de abas ao abrir muitos documentos na mesma janela.",
+    "Menos espera entre páginas em documentos longos e rolagem mais precisa no touchpad.",
+    "O leitor prepara a página seguinte no sentido da leitura quando você começa a navegar.",
+    "Shift com a roda desloca a página na horizontal. Ctrl+Home e Ctrl+End levam à primeira e à última página.",
     "Prévia pública para Windows 10/11 x64. A confirmação com certificado A1 ICP-Brasil real no VALIDAR do ITI está pendente."
   ],
   "status": "preview"
