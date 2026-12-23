@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#123e43">
+  <title>Política de privacidade do PernaPDF</title>
+  <meta name="description" content="Saiba quais dados o PernaPDF usa no Windows, como gerenciar documentos, rascunhos e certificados A1 e quando há comunicação com serviços externos.">
+  <link rel="canonical" href="https://thiagocac.github.io/PernaPDF/privacidade.html">
+  <link rel="icon" href="assets/favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css?v=v1.2.1">
+  <link rel="stylesheet" href="privacidade.css?v=20261222">
+</head>
+<body id="inicio">
+  <a class="skip" href="#principal">Pular para o conteúdo</a>
+  <header class="topbar">
+    <div class="wrap policy-frame policy-header">
+      <a class="brand" href="./" aria-label="PernaPDF, início"><img src="assets/pernapdf-logo.svg" width="180" height="37" alt=""></a>
+      <a class="back" href="./">← Voltar <span>ao site</span></a>
+    </div>
+  </header>
+  <main id="principal">
+    <div class="policy-title">
+      <div class="wrap policy-frame">
+        <time class="date" datetime="2026-12-22">Atualizada em 22 de dezembro de 2026</time>
+        <h1>Política de privacidade do PernaPDF</h1>
+        <p>Seus PDFs são processados no computador. Você pode usar o leitor sem criar uma conta. Aqui explicamos o que fica salvo, quando há acesso à internet e como controlar seus dados no aplicativo e no site oficial.</p>
+      </div>
+    </div>
+    <div class="wrap policy-frame policy-body">
+      <nav aria-label="Nesta página">
+        <strong>Nesta página</strong>
+        <ol>
+          <li><a href="#arquivos">Documentos e imagens</a></li>
+          <li><a href="#perfil">Histórico e rascunhos</a></li>
+          <li><a href="#assinaturas">Certificado A1</a></li>
+          <li><a href="#validacao">Validação e ITI</a></li>
+          <li><a href="#site">Site e atualizações</a></li>
+          <li><a href="#contato">Direitos e contato</a></li>
+        </ol>
+      </nav>
+      <div class="policy-content">
+        <section id="arquivos" aria-labelledby="titulo-arquivos">
+          <h2 id="titulo-arquivos">Documentos e imagens</h2>
+          <p>O PernaPDF para Windows lê os arquivos que você abre ou escolhe para uma tarefa. Isso pode incluir textos, imagens, nomes, metadados, formulários, anotações, assinaturas e dados de outras pessoas. A leitura, a edição, a comparação, a conversão e o reconhecimento de texto (OCR) acontecem localmente.</p>
+          <p>Os PDFs, as imagens e os relatórios que você salva ficam no destino escolhido até você os mover ou excluir. Um relatório pode incluir trechos do documento. Confira o resultado antes de compartilhá-lo. Recortar bordas apenas oculta conteúdo. Para remover informações, aplique as tarjas e confira a cópia final.</p>
+          <p>Ao copiar texto ou caminhos, você os coloca na área de transferência do Windows. Ao imprimir, o conteúdo segue para a fila e a impressora escolhidas. Pastas sincronizadas, unidades de rede e a sincronização da área de transferência podem disponibilizar dados a outros dispositivos ou prestadores, conforme suas configurações.</p>
+        </section>
+        <section id="perfil" aria-labelledby="titulo-perfil">
+          <h2 id="titulo-perfil">Histórico e rascunhos</h2>
+          <p>O histórico e a recuperação de rascunhos começam ativados. Para mudar essas opções, abra <strong>Arquivo → Preferências</strong> e salve as alterações.</p>
+          <ul>
+            <li><strong>Recentes e favoritos.</strong> O aplicativo guarda nomes e caminhos de até 20 arquivos em cada lista para facilitar a reabertura. Consulte as listas em Arquivo. Em Preferências, limpe os recentes ou desative o histórico. Remova os favoritos separadamente. Isso preserva os PDFs originais.</li>
+            <li><strong>Preferências e carimbos.</strong> O tema, o modo de leitura e os modelos de carimbo, com título e cor, ficam salvos no perfil do Windows até você alterá-los ou removê-los. Para excluir um modelo, use <strong>Revisar → Carimbos → Remover modelo</strong>.</li>
+            <li><strong>Rascunhos.</strong> Para recuperar alterações após uma interrupção, o programa guarda uma cópia de trabalho do PDF editável, nome, origem e horário. O Windows protege esses dados para sua conta. O aplicativo limpa os rascunhos da sessão no encerramento normal. Após uma falha, use <strong>Arquivo → Recuperar rascunhos</strong> para recuperar ou excluir cópias pendentes.</li>
+            <li><strong>Diagnóstico.</strong> Em <strong>Ajuda → Diagnóstico do leitor</strong>, você pode consultar eventos recentes do processamento. O registro fica na memória durante a sessão e é descartado ao fechar o leitor.</li>
+          </ul>
+          <p>Na instalação por EXE ou MSI, os dados ficam em <code>%LOCALAPPDATA%&#92;PernaPDF</code>. Na edição MSIX, ficam na pasta de dados locais do pacote, separada da instalação tradicional. As listas e preferências comuns são arquivos locais sem a proteção adicional aplicada aos rascunhos e certificados. Evite compartilhar sua conta do Windows.</p>
+        </section>
+        <section id="assinaturas" aria-labelledby="titulo-assinaturas">
+          <h2 id="titulo-assinaturas">Certificado A1 e senha</h2>
+          <p>Para assinar, você pode escolher <strong>Usar só desta vez</strong> ou cadastrar seu arquivo .pfx ou .p12. O cadastro guarda uma cópia do arquivo, incluindo a chave privada, e dados como titular, emissor e validade. O aplicativo usa a proteção de dados do Windows (DPAPI) vinculada ao seu perfil.</p>
+          <p class="notice"><strong>A opção de lembrar a senha vem marcada no cadastro.</strong> Desmarque-a se preferir digitá-la a cada uso. Uma pessoa com acesso à sua sessão do Windows pode conseguir usar um certificado com senha salva.</p>
+          <p>Em <strong>Assinaturas → Meus certificados</strong>, consulte o cadastro, escolha <strong>Esquecer senha</strong> para apagar a senha salva ou <strong>Remover</strong> para excluir também a cópia local. O cadastro permanece até a remoção ou substituição. Guarde o arquivo original e a senha em segurança antes de trocar de edição ou desinstalar.</p>
+          <p>Ao compartilhar um PDF assinado, os destinatários podem consultar dados públicos do certificado, como nome e identificadores do titular, além de informações da assinatura. Remover o cadastro do leitor não altera os documentos já assinados.</p>
+        </section>
+        <section id="validacao" aria-labelledby="titulo-validacao">
+          <h2 id="titulo-validacao">Validação de assinaturas e ITI</h2>
+          <p>A conferência inicial das assinaturas é local. Ao assinar ou escolher <strong>Consultar cadeia e revogação (internet)</strong>, o PernaPDF pode consultar autoridades certificadoras e serviços do Instituto Nacional de Tecnologia da Informação (ITI) para verificar certificados, revogações e políticas de assinatura. Esses serviços podem receber seu endereço IP, dados técnicos da conexão e identificadores do certificado, como o número de série.</p>
+          <p><strong>Essas consultas não enviam o PDF, a chave privada nem a senha.</strong> Abrir o <a href="https://validar.iti.gov.br/" rel="noreferrer">VALIDAR do ITI</a> apenas abre o navegador. Se você selecionar e enviar o arquivo no portal, o ITI receberá o documento e os dados nele contidos.</p>
+          <p>Se registrar que enviou um PDF ou consultou o resultado, o leitor guarda uma anotação protegida pelo Windows, associada a uma impressão digital do arquivo (hash). São mantidos até 100 registros. Para corrigir ou apagar um deles, abra o mesmo PDF e use <strong>Assinaturas → Verificar assinaturas → Registrar ou corrigir envio deste PDF</strong>. A anotação não comprova aprovação pelo ITI.</p>
+        </section>
+        <section id="site" aria-labelledby="titulo-site">
+          <h2 id="titulo-site">Site, downloads e atualizações</h2>
+          <p>O projeto não usa anúncios nem ferramentas próprias de rastreamento. A busca de funcionalidades e a conferência do instalador pelo código SHA-256 acontecem no navegador. O arquivo selecionado para conferência não é enviado ao site.</p>
+          <p>O GitHub hospeda este site e os downloads diretos. O GitHub Pages registra o endereço IP dos visitantes para segurança. Ao acessar o site ou baixar arquivos, o GitHub pode tratar dados técnicos, como horário, navegador e endereço IP, conforme sua <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer">política de privacidade</a>.</p>
+          <p>Na edição EXE ou MSI, <strong>Ajuda → Verificar atualizações</strong> consulta um arquivo de versão no GitHub Pages por HTTPS. Essa consulta não inclui seus documentos, histórico, certificados ou senhas. Na edição MSIX, a opção abre a Microsoft Store. A distribuição e as atualizações pela loja seguem a <a href="https://privacy.microsoft.com/pt-br/privacystatement" rel="noreferrer">política de privacidade da Microsoft</a>.</p>
+        </section>
+        <section id="contato" aria-labelledby="titulo-contato">
+          <h2 id="titulo-contato">Seus direitos e como entrar em contato</h2>
+          <p>O responsável pelo projeto PernaPDF é o desenvolvedor <a href="https://github.com/thiagocac" rel="noreferrer">thiagocac</a>. Ele não tem acesso remoto aos arquivos e cadastros que ficam no seu computador. Use os controles descritos acima para consultar, corrigir ou excluir dados locais e interromper o armazenamento opcional. Antes de remover o programa, salve seus rascunhos e remova os cadastros que não deseja manter.</p>
+          <p>Para dúvidas gerais sobre privacidade ou sobre como exercer seus direitos de acesso, correção ou exclusão, use o <a href="https://github.com/thiagocac/PernaPDF/issues" rel="noreferrer">suporte do PernaPDF no GitHub</a>. Seu perfil e o conteúdo da solicitação ficam visíveis publicamente. O desenvolvedor usa essas informações para responder à dúvida. As mensagens podem permanecer disponíveis mesmo após o encerramento do chamado.</p>
+          <p class="notice"><strong>O suporte é público.</strong> Escreva apenas dúvidas sem dados pessoais. Não inclua documentos, capturas com informações identificáveis, senhas, códigos de acesso ou certificados.</p>
+          <p>Para informações tratadas diretamente por outros serviços, use os canais do respectivo prestador. Consulte as <a href="https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados" rel="noreferrer">orientações da ANPD para titulares de dados</a>. Esta política será revista quando as práticas do aplicativo ou do site mudarem. A data da última atualização aparece no início da página.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap policy-frame policy-footer">
+      <a class="brand" href="./"><img src="assets/pernapdf-logo.svg" width="150" height="31" alt="PernaPDF"></a>
+      <a class="back" href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
