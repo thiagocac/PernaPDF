@@ -1,13 +1,12 @@
 {
-  "version": "1.2.1",
-  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.2.1/PernaPDF-1.2.1-Setup.exe",
-  "sha256": "ef2520b839882984b4eb4f6145fe644df402c28da51103fda144839188e97d7f",
-  "bytes": 59211600,
+  "version": "1.2.3",
+  "installer_url": "https://github.com/thiagocac/PernaPDF/releases/download/v1.2.3/PernaPDF-1.2.3-Setup.exe",
+  "sha256": "b88824408912104b35d45dc22c7230fa21c0d3fd7e2eda442d7b99efe0840a18",
+  "bytes": 59215696,
   "notes": [
-    "Ao abrir um PDF em outra aba, a primeira página ganha prioridade sobre as miniaturas na fila.",
-    "O leitor reduz as cópias de imagens ao abrir PDFs digitalizados e prepara a próxima página durante a leitura.",
-    "Ao expandir a barra de ferramentas no fim da página, o leitor mantém sua posição.",
-    "O desempenho varia conforme o arquivo e o computador. Nos testes, a primeira aba levou mais tempo para abrir.",
+    "Corrigimos a falha que impedia a assinatura A1 quando o ITI publicava a lista de políticas e sua assinatura em arquivos separados.",
+    "Se você recebeu o aviso sobre a lista de políticas, atualize o PernaPDF e tente assinar novamente com o certificado já cadastrado.",
+    "O programa mantém as verificações de integridade, vigência, cadeia de certificação e revogação.",
     "Prévia para Windows x64. A conferência com certificado A1 real no VALIDAR do ITI continua pendente."
   ],
   "status": "preview"
